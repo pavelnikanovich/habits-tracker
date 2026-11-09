@@ -303,7 +303,7 @@ The summary goes into the epic's ledger entry; the "Before epic 2" decision is m
 
 ## Revision
 
-Two kinds of rules live in this document. Rules that rest on a mechanism — one full task statement, TDD and pass/fail checks, decisions kept in files, hooks instead of prose, the static-analysis ratchet, fresh-eyes review, the ubiquitous language — need no revision. Rules calibrated to a model — the Models section and effort levels, the numeric thresholds (plan 1.5–2× the spec, ~12 tasks per epic, fast tests ~2 minutes, `CLAUDE.md` ~60 lines), the choice between SDD and Native — hold for Opus 5.5 / Sonnet 5.5 as of 2026-10-28. They are revisited before epic 2, from epic 1 metrics, and whenever the model generation changes.
+Two kinds of rules live in this document. Rules that rest on a mechanism — one full task statement, TDD and pass/fail checks, decisions kept in files, hooks instead of prose, the static-analysis ratchet, fresh-eyes review, the ubiquitous language — need no revision. Rules calibrated to a model — the Models section and effort levels, the numeric thresholds (plan 1.5–2× the spec, ~12 tasks per epic, fast tests ~2 minutes, `CLAUDE.md` ~60 lines), the choice between SDD and Native — hold for Opus 5.5 / Sonnet 5.5 as of 2026-10-28. They were revisited on 2026-11-09 from epic 1's metrics and kept (see "Before epic 2"), and are revisited whenever the model generation changes.
 
 ## Left to the builder
 
