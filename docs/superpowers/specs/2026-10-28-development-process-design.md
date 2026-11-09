@@ -50,7 +50,7 @@ All repository artifacts are in English: documents, specs, plans, the ledger, co
 | GitHub, GitHub Actions | repository, CI/CD on a Linux runner | — |
 | Hetzner VPS, domain `cardlane.eu` | deployment target | developer's own |
 
-speckit skills **removed from the project**: `speckit-tasks`, `speckit-implement`, `speckit-analyze`, `speckit-converge`, `speckit-taskstoissues`. One reason: the task source is the `writing-plans` plan and the executor is superpowers. These skills operate on `tasks.md`, which this project does not have, and while installed they compete with superpowers for the same cycle. `speckit-checklist` is removed too: no step of the process uses it. If `speckit-tasks` is tried before epic 2, `specify init` restores it.
+speckit skills **removed from the project**: `speckit-tasks`, `speckit-implement`, `speckit-analyze`, `speckit-converge`, `speckit-taskstoissues`. One reason: the task source is the `writing-plans` plan and the executor is superpowers. These skills operate on `tasks.md`, which this project does not have, and while installed they compete with superpowers for the same cycle. `speckit-checklist` is removed too: no step of the process uses it.
 
 ## Agent configuration
 
@@ -222,7 +222,9 @@ A change is small if it is one task and adds no new requirements (no new `FR-NNN
 
 ### Before epic 2
 
-Decision: does `writing-plans` stay the only task source, or is `speckit-tasks` tried for simple epics. Decided by epic 1 metrics (see "Metrics").
+Decided from epic 1 metrics (see "Metrics"):
+
+- `writing-plans` stays the only task source; `speckit-tasks` is not tried. Of the 106 rulings of epic 1's execution, 43 trace to the task plan, and 31 of those are decisions it lacked, against 6 details it dictated wrongly: what the plan missed was decisions, which a shorter checklist would not add. `speckit-tasks` writes no `### Task N` heading, `Executor:`, Review Focus or example tables, which subagent-driven execution and the step 8 check rely on. A simple epic gets the light plan of step 8.
 
 **UX design**, with `superpowers:brainstorming`, before epic 2's step 2. Artifact: `docs/superpowers/specs/YYYY-MM-DD-ux-design.md`, for the whole product: the screens and the navigation between them; the interaction patterns every epic reuses (confirmation and warning, forms and their checks, waiting, saved and failed states, the offline and changed-elsewhere notices, empty states); wireframes of the key flows of every epic at 360 and 1280 px (the habit card and today's check-in, fixing a past day in the calendar, creating a Routine and a Commitment with either schedule kind, Commit with its warning, a Release request and its cancellation, archive and restore, delete, a schedule change). It builds on epic 1's baseline (the product design, "Interface"; the shared components) and settles the questions epic 1 left open for it:
 
@@ -293,7 +295,7 @@ The summary goes into the epic's ledger entry; the "Before epic 2" decision is m
 | OTP / email delivery provider. Outbound ports 25 and 465 are probably blocked on new Hetzner servers — to be checked | decided: Resend over its HTTP API, see `docs/superpowers/specs/2026-10-30-email-service-design.md` |
 | Subdomain name on `cardlane.eu` | decided: see the product design, Constraints |
 | CI/CD artifacts (what is built, how it is delivered to the VPS) | epic 1, `speckit-plan` |
-| `writing-plans` or `speckit-tasks` for epics 2+ | before epic 2, by metrics |
+| `writing-plans` or `speckit-tasks` for epics 2+ | decided: `writing-plans`, see "Before epic 2" |
 | Interaction design of the product (screens, navigation, patterns, flows of every epic) | before epic 2: the UX design, see "Before epic 2" |
 | Decisions and traps of epics 2–8 against the constitution and epic 1 | before epic 2: the runway check, see "Before epic 2" |
 
