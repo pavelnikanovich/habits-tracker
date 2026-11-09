@@ -32,7 +32,7 @@ Never:
 Ask first, because each changes something the developer approved:
 - a new dependency (package, service or tool): propose it with the function that breaks without it;
 - a database schema change beyond `data-model.md`: propose the change to `data-model.md` first;
-- a file outside the task's boundaries: name the file and the reason;
+- a file outside the task's boundaries: name the file and the reason. A file missing from the task's `Files:` list is inside them when the task's tests need it and it changes no other task's behavior: name it and the reason in the report instead;
 - a divergence from the spec: report it instead of choosing a reading.
 
 In subagent-driven execution the implementer asks the controller, which rules and records the ruling in the SDD progress ledger. A new dependency, a schema change and a spec divergence still stop execution and go to the developer.
