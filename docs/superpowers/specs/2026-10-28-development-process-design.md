@@ -247,6 +247,7 @@ The plan is written by `writing-plans` 7.0.0 and records decisions, not code. In
 - Task heading: `### Task N: [US1][FR-003] <name>`. The literal `Task N` is required — subagent-driven-development scripts depend on it.
 - `Spec:` field points to `specs/NNN-<epic>/spec.md`, alongside `plan.md` and `data-model.md`.
 - `Executor:` field — `subagent`, `developer` or `manual` (see "Division of work").
+- `Files:` lists the files the task is expected to touch. A file missing from it that the task's tests need, and that changes no other task's behavior, is within the task: the executor names it and the reason in its report and the reviewer checks it, with no ruling. Any other file outside the list is asked first. In epic 1, 19 of 106 rulings only accepted such a file.
 - Global Constraints: values from the constitution and `plan.md` are copied verbatim. Every value from the spec and `data-model.md` (limits, lengths, lifetimes, enumerations) names the task whose test asserts it, e.g. `OTP TTL = 10 min — Task 3`. A value with no asserting task is a gap the human review at step 8 rejects.
 - A section with the entity and type model for the whole epic, so one entity is not defined differently in two tasks.
 - Review Focus — inputs and cases where an error costs most (epic 1: expired or reused code, code guessing, email enumeration, redirect after sign-in to a foreign domain, a code presented for another email). Every Review Focus input becomes a negative test in the plan that attempts the attack; it is not left as a note for the reviewer.
