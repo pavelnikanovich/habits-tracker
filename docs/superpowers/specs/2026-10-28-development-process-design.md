@@ -119,9 +119,10 @@ The controller names the model explicitly for every subagent. Plans are prose de
 |---|---|---|
 | Implementer | Sonnet; Opus for foundation tasks and tasks needing design judgment | same |
 | Task reviewer | Opus | by diff risk, per the SDD Model Selection rule; Opus for tasks with Review Focus |
+| Re-review of a fix round | Opus | Sonnet |
 | Final branch review, intermediate branch review | Opus | Opus |
 
-Epic 1 keeps every reviewer on Opus: it is the security epic and the baseline for comparison.
+Epic 1 keeps every reviewer on Opus: it is the security epic and the baseline for comparison. The epic 2+ column was confirmed by epic 1's metrics: the Sonnet task reviews it ran found fixes, the Sonnet re-reviews of fix rounds were the cheapest dispatches, and its one Critical passed an Opus task review and was caught by the final review.
 
 Effort: `medium` by default; `high` for brainstorming, `speckit-plan`, `writing-plans`, debugging, database schema and migration tasks, and the final review; `max` is not used.
 
