@@ -254,7 +254,7 @@ The plan is written by `writing-plans` 7.0.0 and records decisions, not code. In
 - Each task states whether it depends on other tasks. Foundation tasks — those other tasks depend on — are marked. After the last foundation task the controller runs `superpowers:requesting-code-review` over the whole branch before dependent tasks start. An epic without such structure has no intermediate review.
 - Algorithms are specified by example tables that become parameterized tests (e.g. streak counting: check-ins, today, expected streak). Code appears in the plan only where examples cannot pin the behavior down.
 - The plan writer does not edit speckit artifacts (`spec.md`, `plan.md` and others). If it finds an error in them, it stops and reports.
-- Size guide: the plan is about 1.5–2 times longer than the spec. A plan made mostly of code rewrites the program and must be redone.
+- Size guide: the plan is about 1.5–2 times longer than the spec. A plan made mostly of code rewrites the program and must be redone. A plan beyond the guide is a ledger line with its reason. Epic 1's plan was 3.4 times the spec, its task texts alone 2.5 times, yet its tasks drew 12 fix rounds and 20 review findings; the guide stands until metric 5 gives data to move it.
 
 **Task readiness criterion:** from the task text, the repository and the spec, the executor arrives at exactly one reasonable result and checks it itself with a runnable pass/fail test. The task records decisions that cannot be derived from the repository and the spec, and nothing the executor will find on its own.
 
@@ -280,7 +280,7 @@ For each subagent task:
 For each epic:
 
 4. what the final branch review found;
-5. how long the developer spent reading the task plan;
+5. how long the developer spent reading the task plan: the developer names the minutes when the step 8 review ends, and the agent records them;
 6. how many times a correction had to be repeated within one session (a problem signal), and separately how many sessions were restarted from a consolidated statement (the remedy, not a problem);
 7. which `CLAUDE.md` rules or hooks were added because of errors, with links to the commits.
 
